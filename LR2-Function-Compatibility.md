@@ -1,0 +1,206 @@
+# LR2 SETUP
+
+## MAIN
+
+|Function|Status|Comment|
+|---|---|---|
+|LR2IR|WON'T SUPPORT|No comment about this.|
+|Generate play video (動画作成 button)|WON'T SUPPORT||
+
+## JUKEBOX1 tab
+
+|Function|Status|Comment|
+|---|---|---|
+|Add and Delete folders|SUPPORTED||
+|Browse tree|WON'T SUPPORT||
+|Drag and drop|WON'T SUPPORT||
+|Built-in generating MP3/video|WON'T SUPPORT||
+|Auto convert wav->ogg / bmp->png|WON'T SUPPORT||
+|Search hidden charts|WON'T SUPPORT||
+
+
+## JUKEBOX2 tab
+
+|Function|Status|Comment|
+|---|---|---|
+|RANDOM SELECT folder|NOT SUPPORTED||
+|FAVORITE folder|NOT SUPPORTED||
+|IGNORE folder|NOT SUPPORTED||
+|PLAYCOUNT TOP10 folder|NOT SUPPORTED||
+|LEVEL folder|NOT SUPPORTED||
+|CLEAR folder|NOT SUPPORTED||
+|PLAYRANK folder|NOT SUPPORTED||
+|Insane BMS folder|NOT SUPPORTED|Add as normal difficulty table via http links|
+|Set search chart max result count|TODO|Currently hardcoded to 1000|
+|Set new song flash duration (hour)|SUPPORTED||
+
+## OPTION tab
+
+|Function|Status|Comment|
+|---|---|---|
+|HI SPEED|SUPPORTED|range is limited to 0.25x - 10.0x|
+|HI SPEED MARGIN customize|NOT SUPPORTED|Currently hardcoded to 25|
+|Base speed|WON'T SUPPORT||
+|Lanecover MARGIN customize|WON'T SUPPORT|Players should adjust with turntable|
+|Miss BGA duration|SUPPORTED||
+|Minumum input interval|SUPPORTED||
+|Music list scroll speed customize|SUPPORTED||
+|Replace Image font with system font|WON'T SUPPORT||
+|popn controller music list keymap|SUPPORTED||
+|Assign 1/3 key to scroll|NOT SUPPORTED||
+|Output system log|-||
+|Load song at scene switchover (Disable parallel loading)|WON'T SUPPORT||
+|Disable mouse right click exit|NOT SUPPORTED||
+|Folder Lamp|NOT SUPPORTED||
+|Disable system keys (e.g.: WIN)|NOT SUPPORTED||
+|Use Up/Down arrow key to adjust HI SPEED|NOT SUPPORTED||
+
+
+## SELECT tab
+
+|Function|Status|Comment|
+|---|---|---|
+|beta1 style difficulty change|WON'T SUPPORT||
+|Disable playmode "ALL"|NOT SUPPORTED||
+|Disable difficulty "ALL"|NOT SUPPORTED||
+|Disable playmode "SINGLE(5+7)"|NOT SUPPORTED||
+|Disable playmode "DOUBLE(10+14)"|NOT SUPPORTED||
+|Ignore 10/14keys|NOT SUPPORTED||
+|Ignore 9keys|NOT SUPPORTED||
+|Ignore 5keys if 7keys exist|NOT SUPPORTED||
+|Disable difficulty filter|WON'T SUPPORT||
+|Customize Max Level (used on level bargraphs)|NOT SUPPORTED|Currently hardcoded to 10/12/50|
+|Enable Preview|SUPPORTED||
+|Remove #SUBTITLE from song bar|NOT SUPPORTED||
+
+
+## SYSTEM tab
+|Function|Status|Comment|
+|---|---|---|
+|16bit color|WON'T SUPPORT||
+|vsync|SUPPORTED||
+|indicate full-screen monitor|NOT SUPPORTED||
+|software rendering|WON'T SUPPORT||
+|Sound backend: DirectSound|WON'T SUPPORT|Use WASAPI instead|
+|Sound backend: WASAPI|SUPPORTED||
+|Sound backend: ASIO|SUPPORTED||
+|Modify sound buffer size|SUPPORTED||
+|Disable FMOD soundsystem|WON'T SUPPORT||
+|Use high performance timer (not recommended)|WON'T SUPPORT||
+
+
+# LR2body
+
+## SELECT
+|Function|Status|Comment|
+|---|---|---|
+|list scrolling|PARTIAL|gliches on some computers|
+|Course: COURSE|NOT SUPPORTED||
+|Course: NONSTOP|NOT SUPPORTED||
+|Course: CLASS|PARTIAL|NEW COURSE not supported yet; Can not play Replays|
+|BMS Folder|SUPPORTED||
+|Tables|SUPPORTED||
+|Course: COURSE|NOT SUPPORTED||
+|Sort|SUPPORTED||
+|PLAYSTYLE Filter|SUPPORTED||
+|DIFFICULTY Filter|SUPPORTED||
+|Press SELECT key to switch difficulty|SUPPORTED|Tap: next sabun; Hold: next difficulty|
+|HELP button|NOT SUPPORTED|Display a full-screen text introducing functions. #HELPFILE|
+|REPLAY button|SUPPORTED|All replays regardless of score are saved. May support picking replay from list in the future|
+|AUTOPLAY button|SUPPORTED||
+|READTEXT button|NOT SUPPORTED|Display a full-screen text of all txt files of selected chart|
+|SEARCH|PARTIAL|Some usages are not supported yet. See below|
+|SEARCH: Keyword|SUPPORTED||
+|SEARCH: File Path|NOT SUPPORTED||
+|SEARCH: Level|NOT SUPPORTED|Input number 1-99; 10+, 5-|
+|SEARCH: /hash|NOT SUPPORTED|Show MD5 of selected chart|
+|SEARCH: /path|NOT SUPPORTED|Show file path of selected chart|
+|SEARCH: /deletescore|NOT SUPPORTED|Delete score of selected chart|
+|PLAY OPTION: RANDOM|SUPPORTED|Added R-RANDOM, SYN-RAN(DB), SYM-RAN(DB)|
+|PLAY OPTION: GAUGE|SUPPORTED|Added EX-HARD, ASSIST-EASY|
+|PLAY OPTION: ASSIST|SUPPORTED||
+|PLAY OPTION: PLAYSTYLE|SUPPORTED||
+|PLAY OPTION: BATTLE|PARTIAL|Removed: SP-to-DP, DP-to-SP, COUPLE, 9-to-7|
+|PLAY OPTION: HI SPEED|SUPPORTED||
+|PLAY OPTION: TARGET|PARTIAL|Removed: IR TOP, IR NEXT, IR AVERAGE|
+|PLAY OPTION: DP FLIP|SUPPORTED||
+|PLAY OPTION: HS-FIX|PARTIAL|Should ignore parts without notes|
+|SYSTEM OPTION: Ghost position|SUPPORTED||
+|SYSTEM OPTION: Score graph|SUPPORTED||
+|SYSTEM OPTION: Default target|SUPPORTED||
+|SYSTEM OPTION: BGA|SUPPORTED||
+|SYSTEM OPTION: BGA SIZE|SUPPORTED||
+|SYSTEM OPTION: JUDGE TIMING|SUPPORTED||
+|SYSTEM OPTION: JUDGE AUTO ADJUST|NOT SUPPORTED||
+|SYSTEM OPTION: LANE COVER|NOT SUPPORTED|Unsure how to deal with this|
+|SYSTEM OPTION: SCREEN MODE|WON'T SUPPORT|toggle in new system menu|
+|SYSTEM OPTION: REPLAY|NOT SUPPORTED||
+|SCORE OPTION: Option history|NOT SUPPORTED||
+|SCORE OPTION: Judge count|SUPPORTED||
+|SCORE OPTION: EX Score|SUPPORTED||
+|SCORE OPTION: Max combo|SUPPORTED||
+|SCORE OPTION: Min miss|SUPPORTED||
+|SCORE OPTION: Play count|SUPPORTED||
+|SCORE OPTION: Clear count|SUPPORTED||
+|SCORE OPTION: Fail count|SUPPORTED||
+|TAG EDITOR: Info|NOT SUPPORTED|These datas are stored in tag.db; Not sure how to handle with this|
+|TAG EDITOR: Max number of tracks|NOT SUPPORTED|Limit list count when entering a folder|
+|EFFECTS: VOLUME|SUPPORTED||
+|EFFECTS: EQ|SUPPORTED||
+|EFFECTS: FX PITCH|SUPPORTED||
+|EFFECTS: FX 1-3|SUPPORTED?|Certain DSP behavior may differ|
+|PLAYER STATUS: TOTAL PLAY COUNT|NOT SUPPORTED||
+|PLAYER STATUS: TOTAL JUDGE COUNT|NOT SUPPORTED||
+|PLAYER STATUS: RUNNING COMBO|NOT SUPPORTED||
+|PLAYER STATUS: TRIAL|WON'T SUPPORT||
+|F1|NOT SUPPORTED|Display help text of F2-F8|
+|F2 (Maniac options)|NOT SUPPORTED|May implement a few. Not yet|
+|F3 (Change difficulty filter)|NOT SUPPORTED||
+|F4 (Switch window mode)|NOT SUPPORTED||
+|F5 (LR2IR page)|NOT SUPPORTED||
+|F6 (Screenshot)|NOT SUPPORTED||
+|F7 (Show FPS)|NOT SUPPORTED||
+|F8 (Reload folder)|SUPPORTED||
+|Extra mode|NOT SUPPORTED|Hold START+2 to toggle. Add notes into chart, also saves score|
+|Skin customize options|PARTIAL|Some skins come with customize menu, which is not supported very well|
+
+
+## PLAY
+|Function|Status|Comment|
+|---|---|---|
+|5keys|SUPPORTED||
+|7keys|SUPPORTED||
+|9keys|SUPPORTED||
+|10keys|SUPPORTED||
+|14keys|SUPPORTED||
+|LOCAL BATTLE|SUPPORTED||
+|MY BEST graph|SUPPORTED|replay file must exist|
+|TARGET graph|SUPPORTED||
+|FAST/SLOW|SUPPORTED||
+|Replay saving|SUPPORTED|Not compatible with .lr2rep|
+
+
+## RESULT
+|Function|Status|Comment|
+|---|---|---|
+|Score graph / Gauge graph|PARTIAL|LR2 renders the lines with #SRC definitions|
+|Quick retry|SUPPORTED|not tested|
+
+
+## KEY CONFIG
+|Function|Status|Comment|
+|---|---|---|
+|5/7/9 keys switch|SUPPORTED||
+|Keyboard|SUPPORTED|DirectInput8 polling|
+|Controller|SUPPORTED|DirectInput8 polling; double click turntable to bind absolute axis|
+|MIDI|NOT SUPPORTED||
+
+
+## SKIN CONFIG
+|Function|Status|Comment|
+|---|---|---|
+|live preview|SUPPORTED||
+|Skin switch|SUPPORTED||
+|customize options|SUPPORTED?|A player reports the options keep resetting|
+|RANDOM option|SUPPORTED||
+
