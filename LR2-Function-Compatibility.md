@@ -97,10 +97,8 @@
 |list scrolling|PARTIAL|gliches on some computers|
 |Course: COURSE|NOT SUPPORTED||
 |Course: NONSTOP|NOT SUPPORTED||
-|Course: CLASS|PARTIAL|NEW COURSE not supported yet; Can not play Replays|
+|Course: CLASS|PARTIAL|Put .lr2crs files into gamedata/courses. NEW COURSE not supported yet; Can not play Replays|
 |BMS Folder|SUPPORTED||
-|Tables|SUPPORTED||
-|Course: COURSE|NOT SUPPORTED||
 |Sort|SUPPORTED||
 |PLAYSTYLE Filter|SUPPORTED||
 |DIFFICULTY Filter|SUPPORTED||
@@ -148,7 +146,7 @@
 |EFFECTS: VOLUME|SUPPORTED||
 |EFFECTS: EQ|SUPPORTED||
 |EFFECTS: FX PITCH|SUPPORTED||
-|EFFECTS: FX 1-3|SUPPORTED?|Certain DSP behavior may differ|
+|EFFECTS: FX 1-3|SUPPORTED?|Certain DSP behavior may differ. Fix later referring to LR2files\スキン関連ドキュメント\effects.txt|
 |PLAYER STATUS: TOTAL PLAY COUNT|NOT SUPPORTED||
 |PLAYER STATUS: TOTAL JUDGE COUNT|NOT SUPPORTED||
 |PLAYER STATUS: RUNNING COMBO|NOT SUPPORTED||
@@ -203,4 +201,74 @@
 |Skin switch|SUPPORTED||
 |customize options|SUPPORTED?|A player reports the options keep resetting|
 |RANDOM option|SUPPORTED||
+|Use 7k skin for 5k|NOT SUPPORTED|implement after #SCRATCH|
 
+
+# .lr2skin
+
+## tags
+
+|Tag|Status|Comment|
+|---|---|---|
+|#INFORMATION|SUPPORTED||
+|#CUSTOMIZE|SUPPORTED||
+|#ENDOFHEADER|PARTIAL|How this work is uncertain. May need fixes or completely ignore this tag|
+|#CUSTOMFILE|SUPPORTED||
+|#IF/#ELSEIF/#ELSE/#ENDIF|SUPPORTED||
+|#INCLUDE|SUPPORTED||
+|#SETOPTION|SUPPORTED|only accept 900-999. Not sure if LR2 accept others|
+|#STARTINPUT|SUPPORTED||
+|#SKIP|SUPPORTED||
+|#SCENETIME|SUPPORTED||
+|#LOADSTART|SUPPORTED||
+|#LOADEND|SUPPORTED||
+|#PLAYSTART|SUPPORTED||
+|#CLOSE|SUPPORTED||
+|#FADEOUT|SUPPORTED||
+|#RELOADBANNER|SUPPORTED|this tag is ignored at implementation|
+|#TRANSCOLOR|SUPPORTED||
+|#FLIPSIDE|SUPPORTED||
+|#DISABLEFLIP|SUPPORTED||
+|#SCRATCH|NOT SUPPORTED||
+|#CUSTOMOPTION|SUPPORTED||
+|#HELPFILE|NOT SUPPORTED||
+|#IMAGE|SUPPORTED||
+|#FONT|SUPPORTED|load bundled Noto Sans|
+|#LR2FONT|SUPPORTED||
+|#SRC_NUMBER|SUPPORTED||
+|#SRC_SLIDER|SUPPORTED||
+|#SRC_BARGRAPH|SUPPORTED||
+|#SRC_BUTTON|SUPPORTED||
+|#SRC_ONMOUSE|SUPPORTED||
+|#SRC_TEXT|SUPPORTED||
+|#SRC_BGA|SUPPORTED||
+|#SRC_JUDGELINE|SUPPORTED||
+|#SRC_LINE|SUPPORTED||
+|#SRC_NOTE|SUPPORTED||
+|#SRC_NOWJUDGE_1P/2P|SUPPORTED||
+|#SRC_NOWCOMBO_1P/2P|SUPPORTED||
+|#SRC_GROOVEGAUGE|SUPPORTED||
+|#SRC_BAR_BODY|SUPPORTED||
+|#BAR_CENTER|SUPPORTED||
+|#BAR_AVAILABLE|SUPPORTED||
+|#SRC_BAR_FLASH|SUPPORTED||
+|#SRC_BAR_LEVEL|SUPPORTED||
+|#SRC_BAR_LAMP|SUPPORTED||
+|#SRC_BAR_TITLE|SUPPORTED||
+|#SRC_BAR_RANK|SUPPORTED||
+|#SRC_BAR_RIVAL|SUPPORTED||
+|#SRC_README|NOT SUPPORTED||
+|#SRC_MOUSECURSOR|SUPPORTED||
+|#SRC_GAUGECHART_1P/2P|PARTIAL|image def should not be ignored|
+|#SRC_SCORECHART|PARTIAL|image def should not be ignored|
+
+## etc
+|Function|Status|Comment|
+|---|---|---|
+|blend 6 XOR|?|LR2 appears to handle this as ADD|
+|blend 9 描画先の色の反転値を掛ける|NOT SUPPORTED||
+|blend 10 反転描画|SUPPORTED|not well implemented. performance may drop if used frequently|
+|blend 11 αチャンネル考慮付乗算|PARTIAL|background is glitched|
+|acc|SUPPORTED|algorithm is extracted from LR2 binary|
+|angle|PARTIAL|center point is off on 480p skins|
+|#LR2FONT .dxa|SUPPORTED|extracts .dxa contents to hard disk at loading|
