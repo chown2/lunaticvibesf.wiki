@@ -49,6 +49,7 @@
 |popn controller music list keymap|SUPPORTED||
 |Assign 1/3 key to scroll|NOT SUPPORTED||
 |Output system log|-||
+|Disable skin preview|NOT SUPPORTED|Display thumbnail defined at #INFORMATION if disabled|
 |Load song at scene switchover (Disable parallel loading)|WON'T SUPPORT||
 |Disable mouse right click exit|NOT SUPPORTED||
 |Folder Lamp|NOT SUPPORTED||
@@ -61,17 +62,17 @@
 |Function|Status|Comment|
 |---|---|---|
 |beta1 style difficulty change|WON'T SUPPORT||
-|Disable playmode "ALL"|NOT SUPPORTED||
-|Disable difficulty "ALL"|NOT SUPPORTED||
-|Disable playmode "SINGLE(5+7)"|NOT SUPPORTED||
-|Disable playmode "DOUBLE(10+14)"|NOT SUPPORTED||
-|Ignore 10/14keys|NOT SUPPORTED||
-|Ignore 9keys|NOT SUPPORTED||
-|Ignore 5keys if 7keys exist|NOT SUPPORTED||
+|Disable playmode "ALL"|SUPPORTED|from 0.9.2|
+|Disable difficulty "ALL"|SUPPORTED|from 0.9.2|
+|Disable playmode "SINGLE(5+7)"|SUPPORTED|from 0.9.2|
+|Disable playmode "DOUBLE(10+14)"|SUPPORTED|from 0.9.2|
+|Ignore 10/14keys|SUPPORTED|from 0.9.2|
+|Ignore 9keys|SUPPORTED|from 0.9.2|
+|Ignore 5keys if 7keys exist|SUPPORTED|from 0.9.2|
 |Disable difficulty filter|WON'T SUPPORT||
 |Customize Max Level (used on level bargraphs)|NOT SUPPORTED|Currently hardcoded to 10/12/50|
 |Enable Preview|SUPPORTED||
-|Remove #SUBTITLE from song bar|NOT SUPPORTED||
+|Remove #SUBTITLE from song bar|SUPPORTED|from 0.9.2|
 
 
 ## SYSTEM tab
@@ -103,7 +104,7 @@
 |PLAYSTYLE Filter|SUPPORTED||
 |DIFFICULTY Filter|SUPPORTED||
 |Press SELECT key to switch difficulty|SUPPORTED|Tap: next sabun; Hold: next difficulty|
-|HELP button|NOT SUPPORTED|Display a full-screen text introducing functions. #HELPFILE|
+|HELP button|NOT SUPPORTED|Display a full-screen text of #HELPFILE|
 |REPLAY button|SUPPORTED|All replays regardless of score are saved. May support picking replay from list in the future|
 |AUTOPLAY button|SUPPORTED||
 |READTEXT button|NOT SUPPORTED|Display a full-screen text of all txt files of selected chart|
@@ -156,8 +157,8 @@
 |F3 (Change difficulty filter)|NOT SUPPORTED||
 |F4 (Switch window mode)|NOT SUPPORTED||
 |F5 (LR2IR page)|NOT SUPPORTED||
-|F6 (Screenshot)|NOT SUPPORTED||
-|F7 (Show FPS)|NOT SUPPORTED||
+|F6 (Screenshot)|SUPPORTED|from 0.9.2|
+|F7 (Show FPS)|SUPPORTED|from 0.9.2|
 |F8 (Reload folder)|SUPPORTED||
 |Extra mode|NOT SUPPORTED|Hold START+2 to toggle. Add notes into chart, also saves score|
 |Skin customize options|PARTIAL|Some skins come with customize menu, which is not supported very well|
@@ -176,13 +177,21 @@
 |TARGET graph|SUPPORTED||
 |FAST/SLOW|SUPPORTED||
 |Replay saving|SUPPORTED|Not compatible with .lr2rep|
+|1 (Skin position)|NOT SUPPORTED||
+|2 (Skin scale)|NOT SUPPORTED||
+|3 (Judge position)|NOT SUPPORTED||
+|4 (Note size)|NOT SUPPORTED||
+|5 (Dark mode)|NOT SUPPORTED||
+|6 (1P Note position)|NOT SUPPORTED||
+|7 (2P Note position)|NOT SUPPORTED||
 
 
 ## RESULT
 |Function|Status|Comment|
 |---|---|---|
 |Score graph / Gauge graph|PARTIAL|LR2 renders the lines with #SRC definitions|
-|Quick retry|SUPPORTED|not tested|
+|Score saving|SUPPORTED||
+|Quick retry|SUPPORTED|W+B: same random seed; START+SELECT: new seed; not tested|
 
 
 ## KEY CONFIG
@@ -211,9 +220,9 @@
 |Tag|Status|Comment|
 |---|---|---|
 |#INFORMATION|SUPPORTED||
-|#CUSTOMIZE|SUPPORTED||
-|#ENDOFHEADER|PARTIAL|How this work is uncertain. May need fixes or completely ignore this tag|
+|#CUSTOMOPTION|SUPPORTED||
 |#CUSTOMFILE|SUPPORTED||
+|#ENDOFHEADER|PARTIAL|How this work is uncertain. May need fixes or completely ignore this tag|
 |#IF/#ELSEIF/#ELSE/#ENDIF|SUPPORTED||
 |#INCLUDE|SUPPORTED||
 |#SETOPTION|SUPPORTED|only accept 900-999. Not sure if LR2 accept others|
@@ -230,7 +239,6 @@
 |#FLIPSIDE|SUPPORTED||
 |#DISABLEFLIP|SUPPORTED||
 |#SCRATCH|NOT SUPPORTED||
-|#CUSTOMOPTION|SUPPORTED||
 |#HELPFILE|NOT SUPPORTED||
 |#IMAGE|SUPPORTED||
 |#FONT|SUPPORTED|load bundled Noto Sans|
