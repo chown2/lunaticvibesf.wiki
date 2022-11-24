@@ -98,7 +98,7 @@
 |list scrolling|PARTIAL|gliches on some computers|
 |Course: COURSE|NOT SUPPORTED||
 |Course: NONSTOP|NOT SUPPORTED||
-|Course: CLASS|PARTIAL|Put .lr2crs files into gamedata/courses. NEW COURSE not supported yet; Can not play Replays|
+|Course: CLASS|PARTIAL|Put .lr2crs files into gamedata/courses. NEW COURSE not supported yet|
 |BMS Folder|SUPPORTED||
 |Sort|SUPPORTED||
 |PLAYSTYLE Filter|SUPPORTED||
