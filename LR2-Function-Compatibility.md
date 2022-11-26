@@ -95,7 +95,7 @@
 ## SELECT
 |Function|Status|Comment|
 |---|---|---|
-|list scrolling|PARTIAL|gliches on some computers|
+|list scrolling|SUPPORTED||
 |Course: COURSE|NOT SUPPORTED||
 |Course: NONSTOP|NOT SUPPORTED||
 |Course: CLASS|PARTIAL|Put .lr2crs files into gamedata/courses. NEW COURSE not supported yet|
@@ -210,7 +210,7 @@
 |Skin switch|SUPPORTED||
 |customize options|SUPPORTED?|A player reports the options keep resetting|
 |RANDOM option|SUPPORTED||
-|Use 7k skin for 5k|NOT SUPPORTED|implement after #SCRATCH|
+|Use 7k skin for 5k|SUPPORTED|from 0.9.2|
 
 
 # .lr2skin
@@ -238,7 +238,7 @@
 |#TRANSCOLOR|SUPPORTED||
 |#FLIPSIDE|SUPPORTED||
 |#DISABLEFLIP|SUPPORTED||
-|#SCRATCH|NOT SUPPORTED||
+|#SCRATCHSIDE|SUPPORTED|from 0.9.2|
 |#HELPFILE|NOT SUPPORTED||
 |#IMAGE|SUPPORTED||
 |#FONT|SUPPORTED|load bundled Noto Sans|
