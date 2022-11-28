@@ -99,6 +99,7 @@
 |Course: COURSE|NOT SUPPORTED||
 |Course: NONSTOP|NOT SUPPORTED||
 |Course: CLASS|PARTIAL|Put .lr2crs files into gamedata/courses. NEW COURSE not supported yet|
+|NEW SONGS folder|NOT SUPPORTED||
 |BMS Folder|SUPPORTED||
 |Sort|SUPPORTED||
 |PLAYSTYLE Filter|SUPPORTED||
@@ -115,6 +116,10 @@
 |SEARCH: /hash|NOT SUPPORTED|Show MD5 of selected chart|
 |SEARCH: /path|NOT SUPPORTED|Show file path of selected chart|
 |SEARCH: /deletescore|NOT SUPPORTED|Delete score of selected chart|
+|SEARCH: /avi|-|undocumented; |
+|SEARCH: /irupdateall|-|undocumented; |
+|SEARCH: /rename|-|undocumented; |
+|SEARCH: /uninstall|-|undocumented; |
 |PLAY OPTION: RANDOM|SUPPORTED|Added R-RANDOM, SYN-RAN(DB), SYM-RAN(DB)|
 |PLAY OPTION: GAUGE|SUPPORTED|Added EX-HARD, ASSIST-EASY|
 |PLAY OPTION: ASSIST|SUPPORTED||
@@ -147,7 +152,7 @@
 |EFFECTS: VOLUME|SUPPORTED||
 |EFFECTS: EQ|SUPPORTED||
 |EFFECTS: FX PITCH|SUPPORTED||
-|EFFECTS: FX 1-3|SUPPORTED?|Certain DSP behavior may differ. Fix later referring to LR2files\スキン関連ドキュメント\effects.txt|
+|EFFECTS: FX 1-3|PARTIAL|all works except CHORUS; fmod has removed some parameters|
 |PLAYER STATUS: TOTAL PLAY COUNT|NOT SUPPORTED||
 |PLAYER STATUS: TOTAL JUDGE COUNT|NOT SUPPORTED||
 |PLAYER STATUS: RUNNING COMBO|NOT SUPPORTED||
@@ -167,11 +172,11 @@
 ## PLAY
 |Function|Status|Comment|
 |---|---|---|
-|5keys|SUPPORTED||
-|7keys|SUPPORTED||
-|9keys|SUPPORTED||
-|10keys|SUPPORTED||
-|14keys|SUPPORTED||
+|5keys|SUPPORTED|maxscore:100000 pg:100% gr:50% gd:25% combo:0%|
+|7keys|SUPPORTED|maxscore:200000 pg:100% gr:50% gd:25% combo:0%|
+|9keys|SUPPORTED|maxscore:100000 pg:100% gr:50% gd:25% combo:0%|
+|10keys|SUPPORTED|maxscore:100000 pg:100% gr:50% gd:25% combo:0%|
+|14keys|SUPPORTED|maxscore:200000 pg:100% gr:50% gd:25% combo:0%|
 |LOCAL BATTLE|SUPPORTED||
 |MY BEST graph|SUPPORTED|replay file must exist|
 |TARGET graph|SUPPORTED||
@@ -213,19 +218,19 @@
 |Use 7k skin for 5k|SUPPORTED|from 0.9.2|
 
 
-# .lr2skin
+# LR2 Skin
 
-## tags
+## .lr2skin tags
 
 |Tag|Status|Comment|
 |---|---|---|
-|#INFORMATION|SUPPORTED||
-|#CUSTOMOPTION|SUPPORTED||
-|#CUSTOMFILE|SUPPORTED||
-|#ENDOFHEADER|PARTIAL|How this work is uncertain. May need fixes or completely ignore this tag|
+|#INFORMATION|SUPPORTED|Header tag|
+|#CUSTOMOPTION|SUPPORTED|Header tag|
+|#CUSTOMFILE|SUPPORTED|Header tag|
+|#ENDOFHEADER|SUPPORTED||
 |#IF/#ELSEIF/#ELSE/#ENDIF|SUPPORTED||
 |#INCLUDE|SUPPORTED||
-|#SETOPTION|SUPPORTED|only accept 900-999. Not sure if LR2 accept others|
+|#SETOPTION|SUPPORTED|only accept 900-999 (yes 999 is accepted)|
 |#STARTINPUT|SUPPORTED||
 |#SKIP|SUPPORTED||
 |#SCENETIME|SUPPORTED||
@@ -234,15 +239,16 @@
 |#PLAYSTART|SUPPORTED||
 |#CLOSE|SUPPORTED||
 |#FADEOUT|SUPPORTED||
-|#RELOADBANNER|SUPPORTED|this tag is ignored at implementation|
+|#RELOADBANNER|SUPPORTED|always on|
 |#TRANSCOLOR|SUPPORTED||
-|#FLIPSIDE|SUPPORTED||
-|#DISABLEFLIP|SUPPORTED||
+|#FLIPSIDE|NOT SUPPORTED|removed from 0.9.3; tested with several skins on LR2 but seems to do nothing|
+|#FLIPRESULT|SUPPORTED|from 0.9.3|
+|#DISABLEFLIP|SUPPORTED|from 0.9.3|
 |#SCRATCHSIDE|SUPPORTED|from 0.9.2|
 |#HELPFILE|NOT SUPPORTED||
 |#IMAGE|SUPPORTED||
 |#FONT|SUPPORTED|load bundled Noto Sans|
-|#LR2FONT|SUPPORTED||
+|#LR2FONT|SUPPORTED|extracts .dxa contents to hard disk at loading|
 |#SRC_NUMBER|SUPPORTED||
 |#SRC_SLIDER|SUPPORTED||
 |#SRC_BARGRAPH|SUPPORTED||
@@ -269,6 +275,23 @@
 |#SRC_MOUSECURSOR|SUPPORTED||
 |#SRC_GAUGECHART_1P/2P|PARTIAL|image def should not be ignored|
 |#SRC_SCORECHART|PARTIAL|image def should not be ignored|
+|#CUSTOMFOLDER|-||
+|#HORIZONTAL|-||
+|#TEXTMERGIN|-||
+|#NOBGA|-||
+|#EVENT_FADEOUT|-||
+|#EVENT_STARTINPUT|-||
+|#SRC_EVENT_MODE_CURSOR|-|#DST_EVENT_MODE_CURSOR_OFF/#DST_EVENT_MODE_CURSOR_ON|
+|#SRC_MASK|-|#DST_MASK|
+|#DST_EVENT_LOADINGBG|-||
+|#SRC_BAR_STAR|-|#DST_BAR_STAR|
+|#DST_BAR_STAGEFILE|-||
+
+## .lr2ss tags
+
+|Tag|Status|Comment|
+|---|---|---|
+|All sound tags found in default skin|SUPPORTED||
 
 ## etc
 |Function|Status|Comment|
@@ -279,4 +302,4 @@
 |blend 11 αチャンネル考慮付乗算|PARTIAL|background is glitched|
 |acc|SUPPORTED|algorithm is extracted from LR2 binary|
 |angle|PARTIAL|center point is off on 480p skins|
-|#LR2FONT .dxa|SUPPORTED|extracts .dxa contents to hard disk at loading|
+
