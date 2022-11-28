@@ -165,7 +165,7 @@
 |F6 (Screenshot)|SUPPORTED|from 0.9.2|
 |F7 (Show FPS)|SUPPORTED|from 0.9.2|
 |F8 (Reload folder)|SUPPORTED||
-|Extra mode|NOT SUPPORTED|Hold START+2 to toggle. Add notes into chart, also saves score|
+|Extra mode|NOT SUPPORTED|Hold START+2 to toggle. Add notes into chart, also saves score into a separated db|
 |Skin customize options|PARTIAL|Some skins come with customize menu, which is not supported very well|
 
 
@@ -177,6 +177,10 @@
 |9keys|SUPPORTED|maxscore:100000 pg:100% gr:50% gd:25% combo:0%|
 |10keys|SUPPORTED|maxscore:100000 pg:100% gr:50% gd:25% combo:0%|
 |14keys|SUPPORTED|maxscore:200000 pg:100% gr:50% gd:25% combo:0%|
+|Judge rank: EASY||Time (ms): 21/60/116/200/800|
+|Judge rank: NORMAL||Time (ms): 18/40/96/200/650|
+|Judge rank: HARD||Time (ms): 15/32/60/200/600|
+|Judge rank: VERY HARD||Time (ms): 8/27/40/200/600|
 |LOCAL BATTLE|SUPPORTED||
 |MY BEST graph|SUPPORTED|replay file must exist|
 |TARGET graph|SUPPORTED||
@@ -184,11 +188,11 @@
 |Replay saving|SUPPORTED|Not compatible with .lr2rep|
 |1 (Skin position)|NOT SUPPORTED||
 |2 (Skin scale)|NOT SUPPORTED||
-|3 (Judge position)|NOT SUPPORTED||
-|4 (Note size)|NOT SUPPORTED||
+|3 (Judge position)|SUPPORTED|from 0.9.3; Press F1 to call out settings|
+|4 (Note size)|SUPPORTED|^|
 |5 (Dark mode)|NOT SUPPORTED||
-|6 (1P Note position)|NOT SUPPORTED||
-|7 (2P Note position)|NOT SUPPORTED||
+|6 (1P Note position)|SUPPORTED|^|
+|7 (2P Note position)|SUPPORTED|^|
 
 
 ## RESULT
