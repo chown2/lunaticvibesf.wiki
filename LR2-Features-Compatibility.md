@@ -188,7 +188,7 @@
 |Replay saving|SUPPORTED|Not compatible with .lr2rep|
 |1 (Skin position)|NOT SUPPORTED||
 |2 (Skin scale)|NOT SUPPORTED||
-|3 (Judge position)|SUPPORTED|from 0.9.3; Press F1 to call out settings|
+|3 (Judge position)|SUPPORTED|from 0.10.0; Press F1 to call out settings|
 |4 (Note size)|SUPPORTED|^|
 |5 (Dark mode)|NOT SUPPORTED||
 |6 (1P Note position)|SUPPORTED|^|
@@ -245,9 +245,9 @@
 |#FADEOUT|SUPPORTED||
 |#RELOADBANNER|SUPPORTED|always on|
 |#TRANSCOLOR|SUPPORTED|also accepts #TRANSCLOLR, #TRANSCLOLOR|
-|#FLIPSIDE|NOT SUPPORTED|removed from 0.9.3; tested with several skins on LR2 but seems to do nothing|
-|#FLIPRESULT|SUPPORTED|from 0.9.3|
-|#DISABLEFLIP|SUPPORTED|from 0.9.3|
+|#FLIPSIDE|NOT SUPPORTED|removed from 0.10.0; tested with several skins on LR2 but seems to do nothing|
+|#FLIPRESULT|SUPPORTED|from 0.10.0|
+|#DISABLEFLIP|SUPPORTED|from 0.10.0|
 |#SCRATCHSIDE|SUPPORTED|from 0.9.2|
 |#HELPFILE|NOT SUPPORTED||
 |#IMAGE|SUPPORTED||
