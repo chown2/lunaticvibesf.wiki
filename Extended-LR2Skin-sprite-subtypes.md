@@ -4,6 +4,16 @@ Please let me know if any of the following does not work.
 |Index|Description|Comment|
 |---|---|---|
 |9999|Lunatic Vibes flag|always true|
+|102|Selected entry lamp: EASY / ASSISTED EASY|use NOT condition on op1-3 to distinguish multiple types.|
+|104|Selected entry lamp: HARD / EXHARD|^ e.g. 105,-107,-108, |
+|105|Selected entry lamp: FULLCOMBO / PERFECT / MAX|^ You can also switch to new definitions below.|
+|146|Selected entry lamp: EASY|^|
+|147|Selected entry lamp: HARD|^|
+|148|Selected entry lamp: FULLCOMBO|^|
+|106|Selected entry lamp: EXHARD||
+|107|Selected entry lamp: PERFECT||
+|108|Selected entry lamp: MAX||
+|109|Selected entry lamp: ASSISTED EASY||
 |800|1P Lanecover enabled||
 |801|1P Lock note speed enabled||
 |810|2P Lanecover enabled||
@@ -72,6 +82,7 @@ Please let me know if any of the following does not work.
 ## timer
 |Index|Description|Comment|
 |---|---|---|
+|70-89|LN Bomb|Only triggers animation on the first note if used on LN Notes|
 |200|1P SC-L ON||
 |201|1P SC-L OFF||
 |202|1P SC-R ON||
