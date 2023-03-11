@@ -14,6 +14,12 @@ Please let me know if any of the following does not work.
 |107|Selected entry lamp: PERFECT||
 |108|Selected entry lamp: MAX||
 |109|Selected entry lamp: ASSISTED EASY||
+|272|1P Adjusting Hi-speed|holding START / SELECT|
+|273|2P Adjusting Hi-speed|^|
+|274|1P uses SUD+||
+|275|2P uses SUD+||
+|276|1P uses HID+ / LIFT|Added for displaying bottom lanecover number. e.g. #DST_IMAGE op: 276,272,0,|
+|277|2P uses HID+ / LIFT||
 |800|1P Lanecover enabled||
 |801|1P Lock note speed enabled||
 |810|2P Lanecover enabled||
@@ -166,8 +172,11 @@ Please let me know if any of the following does not work.
 |41|2P Gauge Type|Added values ^|
 |42|1P Random Type|Added values 6->9 (7: R-RANDOM, 8: SYNCHRONIZE RANDOM, 9: SYMMETRY RANDOM)|
 |43|2P Random Type|Added values ^|
+|47|1P Green Number||
+|48|2P Green Number||
 |50|1P Lane Effect Type|Added values (OFF / HID+ / SUD+ / SUD+&HID+ / LIFT(new) / LIFT&SUD+(new))|
 |51|2P Lane Effect Type|Added values ^|
+|55|HS-FIX Type|Added values 5->7 (6: Initial BPM, 7: Main BPM)|
 |116|1P SC-ABS|Keyconfig skin only|
 |136|2P SC-ABS|Keyconfig skin only|
 |140|7keys bind Key Name|Added values 23->25 (24: 1P SC-ABS, 25: 2P SC-ABS)|
