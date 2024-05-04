@@ -296,7 +296,7 @@
 
 |Tag|Status|Comment|
 |---|---|---|
-|All sound tags found in default skin|SUPPORTED||
+|All sound tags found in default skin|SUPPORTED|Many other sound sets tested|
 
 ## etc
 |Function|Status|Comment|
