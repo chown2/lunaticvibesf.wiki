@@ -178,10 +178,10 @@
 |9keys|SUPPORTED|maxscore:100000 pg:100% gr:50% gd:25% combo:0%|
 |10keys|SUPPORTED|maxscore:100000 pg:100% gr:50% gd:25% combo:0%|
 |14keys|SUPPORTED|maxscore:200000 pg:100% gr:50% gd:25% combo:0%|
-|Judge rank: EASY||Time (ms): 21/60/116/200/800|
-|Judge rank: NORMAL||Time (ms): 18/40/96/200/650|
-|Judge rank: HARD||Time (ms): 15/32/60/200/600|
-|Judge rank: VERY HARD||Time (ms): 8/27/40/200/600|
+|Judge rank: EASY||Time (ms): 21/60/120/200/1000|
+|Judge rank: NORMAL||Time (ms): 18/40/100/200/1000|
+|Judge rank: HARD||Time (ms): 15/30/60/200/1000|
+|Judge rank: VERY HARD||Time (ms): 8/24/40/200/1000|
 |LOCAL BATTLE|SUPPORTED||
 |MY BEST graph|SUPPORTED|replay file must exist|
 |TARGET graph|SUPPORTED||
