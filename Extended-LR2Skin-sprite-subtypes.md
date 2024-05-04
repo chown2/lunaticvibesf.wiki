@@ -315,3 +315,9 @@ Please let me know if any of the following does not work.
 |286|ARENA P6 modifier short||
 |287|ARENA P7 modifier short||
 |288|ARENA P8 modifier short||
+
+## Skin tags
+|Tag|Comment|
+|---|---|
+|#RESOLUTION|Header tag, Beatoraja extension (1-4 - SD, HD, FHD, UHD)|
+|#SRC_LRV_EXPERIMENTAL_GAUGECHART_MYBEST|LVF extension (experimental, don't use in public skins|
