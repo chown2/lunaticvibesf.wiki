@@ -114,13 +114,13 @@
 |SEARCH: Keyword|SUPPORTED||
 |SEARCH: File Path|NOT SUPPORTED||
 |SEARCH: Level|NOT SUPPORTED|Input number 1-99; 10+, 5-|
-|SEARCH: /hash|NOT SUPPORTED|Show MD5 of selected chart|
-|SEARCH: /path|NOT SUPPORTED|Show file path of selected chart|
-|SEARCH: /deletescore|NOT SUPPORTED|Delete score of selected chart|
-|SEARCH: /avi|-|undocumented; |
-|SEARCH: /irupdateall|-|undocumented; |
-|SEARCH: /rename|-|undocumented; |
-|SEARCH: /uninstall|-|undocumented; |
+|SEARCH: /hash|SUPPORTED|Show MD5 of selected chart|
+|SEARCH: /path|SUPPORTED|Show file path of selected chart|
+|SEARCH: /deletescore|SUPPORTED|Delete score of selected chart|
+|SEARCH: /avi|WON'T SUPPORT|undocumented|
+|SEARCH: /irupdateall|NOT SUPPORTED|undocumented|
+|SEARCH: /rename|WON'T SUPPORT|undocumente |
+|SEARCH: /uninstall|WON'T SUPPORT|undocumented|
 |PLAY OPTION: RANDOM|SUPPORTED|Added R-RANDOM, SYN-RAN(DB), SYM-RAN(DB)|
 |PLAY OPTION: GAUGE|SUPPORTED|Added EX-HARD, ASSIST-EASY|
 |PLAY OPTION: ASSIST|SUPPORTED||
