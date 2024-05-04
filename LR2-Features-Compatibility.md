@@ -4,7 +4,8 @@
 
 |Function|Status|Comment|
 |---|---|---|
-|LR2IR|WON'T SUPPORT|No comment about this.|
+|LR2IR|WON'T SUPPORT||
+|Generic IR|[NOT SUPPORTED](https://github.com/chown2/lunaticvibesf/issues/8)||
 |Generate play video (動画作成 button)|WON'T SUPPORT||
 
 ## JUKEBOX1 tab
