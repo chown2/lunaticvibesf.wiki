@@ -109,7 +109,7 @@
 |HELP button|SUPPORTED|Display a full-screen text of #HELPFILE|
 |REPLAY button|SUPPORTED|All replays regardless of score are saved. May support picking replay from list in the future|
 |AUTOPLAY button|SUPPORTED||
-|READTEXT button|NOT SUPPORTED|Display a full-screen text of all txt files of selected chart|
+|READTEXT button|SUPPORTED|Display a full-screen text of all txt files of selected chart|
 |SEARCH|PARTIAL|Some usages are not supported yet. See below|
 |SEARCH: Keyword|SUPPORTED||
 |SEARCH: File Path|NOT SUPPORTED||
