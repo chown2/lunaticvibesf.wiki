@@ -106,7 +106,7 @@
 |PLAYSTYLE Filter|SUPPORTED||
 |DIFFICULTY Filter|SUPPORTED||
 |Press SELECT key to switch difficulty|SUPPORTED|Tap: next sabun; Hold: next difficulty|
-|HELP button|NOT SUPPORTED|Display a full-screen text of #HELPFILE|
+|HELP button|SUPPORTED|Display a full-screen text of #HELPFILE|
 |REPLAY button|SUPPORTED|All replays regardless of score are saved. May support picking replay from list in the future|
 |AUTOPLAY button|SUPPORTED||
 |READTEXT button|NOT SUPPORTED|Display a full-screen text of all txt files of selected chart|
@@ -250,7 +250,7 @@
 |#FLIPRESULT|SUPPORTED|from 0.10.0|
 |#DISABLEFLIP|SUPPORTED|from 0.10.0|
 |#SCRATCHSIDE|SUPPORTED|from 0.9.2|
-|#HELPFILE|NOT SUPPORTED||
+|#HELPFILE|SUPPORTED||
 |#IMAGE|SUPPORTED||
 |#FONT|SUPPORTED|load bundled Noto Sans|
 |#LR2FONT|SUPPORTED|extracts .dxa contents to hard disk at loading|
