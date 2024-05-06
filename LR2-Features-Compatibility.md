@@ -100,7 +100,7 @@
 |Course: COURSE|NOT SUPPORTED||
 |Course: NONSTOP|NOT SUPPORTED||
 |Course: CLASS|PARTIAL|Put .lr2crs files into gamedata/courses. NEW COURSE not supported yet|
-|NEW SONGS folder|NOT SUPPORTED||
+|NEW SONGS folder|SUPPORTED||
 |BMS Folder|SUPPORTED||
 |Sort|SUPPORTED||
 |PLAYSTYLE Filter|SUPPORTED||
