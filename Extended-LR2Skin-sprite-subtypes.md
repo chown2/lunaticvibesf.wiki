@@ -1,4 +1,5 @@
 Please let me know if any of the following does not work.
+Also, it's a good idea to wrap any uses of these in `#IF,9999,`.
 
 ## dst option
 |Index|Description|Comment|
@@ -316,8 +317,13 @@ Please let me know if any of the following does not work.
 |287|ARENA P7 modifier short||
 |288|ARENA P8 modifier short||
 
+## \#SRC_BAR_TITLE index
+|Index|Description|Comment|
+|---|---|---|
+|2|Folder, falls back to index 0|v0.23.3+|
+
 ## Skin tags
 |Tag|Comment|
 |---|---|
 |#RESOLUTION|Header tag, Beatoraja extension (1-4 - SD, HD, FHD, UHD)|
-|#SRC_LRV_EXPERIMENTAL_GAUGECHART_MYBEST|LVF extension (experimental, don't use in public skins|
+|#SRC_LVF_EXPERIMENTAL_GAUGECHART_MYBEST|LVF extension|
