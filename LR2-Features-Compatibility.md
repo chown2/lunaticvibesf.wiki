@@ -119,7 +119,7 @@
 |SEARCH: /deletescore|SUPPORTED|Delete score of selected chart|
 |SEARCH: /avi|WON'T SUPPORT|undocumented|
 |SEARCH: /irupdateall|NOT SUPPORTED|undocumented|
-|SEARCH: /rename|WON'T SUPPORT|undocumente |
+|SEARCH: /rename|WON'T SUPPORT|undocumented|
 |SEARCH: /uninstall|WON'T SUPPORT|undocumented|
 |PLAY OPTION: RANDOM|SUPPORTED|Added R-RANDOM, SYN-RAN(DB), SYM-RAN(DB)|
 |PLAY OPTION: GAUGE|SUPPORTED|Added EX-HARD, ASSIST-EASY|
